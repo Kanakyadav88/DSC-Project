@@ -11,9 +11,11 @@ How to run:
 1. Create a virtual environment and install dependencies: pip install -r requirements.txt
 2. Open `flipkart_sentiment_analysis.ipynb` in Jupyter and run cells.
 
-Next steps:
+Implementation done:
 
-- Implement preprocessing pipeline (cleaning, lemmatization)
-- Train baseline classifiers (LogisticRegression, SVM) using TF-IDF
+- Implemented preprocessing pipeline (cleaning, lemmatization)
+- Trained baseline classifiers (LogisticRegression, SVM) using TF-IDF
+  
+Next step:
 - Try deep learning models (LSTM) or transformers (fine-tune) for improved accuracy
 - Build a simple web app to classify new reviews
